@@ -85,6 +85,12 @@ img {
   padding-bottom: 182px;
 }
 
+@media (max-width: 450px) {
+  .header {
+    background-position: left top;
+  }
+}
+
 /* !========TRAINERS======= */
 .trainer {
   padding-top: 150px;
