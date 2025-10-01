@@ -588,9 +588,6 @@ label:focus-within {
   .trainer-text {
     font-size: 14px;
   }
-  .trainer-item {
-    border-radius: 10px;
-  }
   /* ------------Monster */
   .monster-btn {
     letter-spacing: 0.14em;
